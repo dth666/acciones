@@ -9,7 +9,7 @@ Incluye dos flujos principales:
 
 ## Requisitos
 
-- Node.js 18 o superior.
+- Node.js 24.18.0 LTS.
 - npm.
 - MySQL con las tablas esperadas por los scripts (`symbol` y `quote`).
 

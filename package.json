@@ -2,8 +2,11 @@
   "name": "acciones",
   "version": "1.0.0",
   "main": "index.js",
+  "engines": {
+    "node": ">=24.18.0 <25"
+  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --check config.js && node --check insert_data.js && node --check load_day.js"
   },
   "author": "",
   "license": "ISC",

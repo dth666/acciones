@@ -38,8 +38,6 @@ DB_NAME=invest
 TIME_ZONE=America/Bogota
 ```
 
-El archivo `.env` contiene credenciales locales y no debe versionarse.
-
 ## Uso
 
 Importar los CSV historicos:
